@@ -410,11 +410,6 @@
                                 </svg>
                             @endif
                         </div>
-                        <!-- Logo Text -->
-                        <div class="text-[#96A480]">
-                            <div class="text-2xl font-bold tracking-wide">{{ ($homeSetting && $homeSetting->navbar_title) ? $homeSetting->navbar_title : 'PROSPEDITY' }}</div>
-                            <div class="text-sm mt-1">{{ ($homeSetting && $homeSetting->navbar_description) ? $homeSetting->navbar_description : 'Prospedity Digital Properties' }}</div>
-                        </div>
                     </a>
                 </div>
             </div>
