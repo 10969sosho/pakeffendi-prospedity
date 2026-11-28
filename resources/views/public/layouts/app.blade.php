@@ -390,7 +390,7 @@
     <!-- NAVBAR -->
     <nav class="navbar" id="navbar">
         <!-- Logo Area -->
-        <div class="logo-area py-4 border-b border-gray-700">
+        <div class="logo-area bg-white py-4 border-b border-gray-200">
             <div class="w-full px-4 sm:px-6 lg:px-8">
                 <div class="flex justify-center">
                     <a href="{{ route('home') }}" class="text-center">
@@ -411,7 +411,7 @@
                             @endif
                         </div>
                         <!-- Logo Text -->
-                        <div class="text-white">
+                        <div class="text-[#96A480]">
                             <div class="text-2xl font-bold tracking-wide">{{ ($homeSetting && $homeSetting->navbar_title) ? $homeSetting->navbar_title : 'PROSPEDITY' }}</div>
                             <div class="text-sm mt-1">{{ ($homeSetting && $homeSetting->navbar_description) ? $homeSetting->navbar_description : 'Prospedity Digital Properties' }}</div>
                         </div>
